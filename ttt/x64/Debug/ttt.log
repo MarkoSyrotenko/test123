@@ -1,0 +1,3 @@
+﻿  ttt.cpp
+C:\Users\Nim\source\repos\ttt\ttt\ttt.cpp(6,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  ttt.vcxproj -> C:\Users\Nim\source\repos\ttt\x64\Debug\ttt.exe
